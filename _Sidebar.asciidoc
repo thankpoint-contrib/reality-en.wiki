@@ -1,6 +1,6 @@
 * link:Home[]
 
-=== Themen
+=== Topics
 * link:Money[]
 * link:Media[]
 * link:Banks[]
