@@ -1,5 +1,8 @@
 = USA
 
+:toc:
+toc::[]
+
 This page does not aim to be anti-american. America is a lovely place and there live millions of great people.
 
 == History of American presidents
@@ -37,12 +40,12 @@ ____
 ____
 This [Federal Reserve Act] establishes the most gigantic trust on earth. When the President Woodrow Wilson signs this bill, the invisible government of the monetary power will be legalized. [...] the worst legislative crime of the ages is perpetrated by this banking and currency bill.
 ____
-
+'''
 [quote, Henry Ford (1863 – 1947), http://en.wikiquote.org/wiki/Talk:Henry_Ford]
 ____
 If the nation knew our banking and monetary system there would be a revolution before tomorrow morning.
 ____
-
+'''
 [quote, Louis T. McFadden (1876 - 1936), http://en.wikiquote.org/wiki/Federal_Reserve_System]
 ____
 Mr. Chairman, we have in this country one of the most corrupt institutions the world has ever known. I refer to the Federal Reserve Board and the Federal reserve banks. The Federal Reserve Board, a Government board, has cheated the Government of the United States out of enough money to pay the national debt. The depredations and the iniquities of the Federal Reserve Board and the Federal reserve banks acting together have cost this country enough money to pay the national debt several times over. This evil institution has impoverished and ruined the people of the United States; has bankrupted itself, and has practically bankrupted our Government. It has done this through defects of the law under which it operates, through the maladministration of that law by the Federal Reserve Board and through the corrupt practices of the moneyed vultures who control it.
