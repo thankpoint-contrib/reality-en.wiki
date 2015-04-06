@@ -1,0 +1,23 @@
+= Money
+
+[quote, Henry Ford (1863 – 1947), http://en.wikiquote.org/wiki/Talk:Henry_Ford]
+____
+If the nation knew our banking and monetary system there would be a revolution before tomorrow morning.
+____
+
+== What is Money?
+Money is so obvious in our daily life that only very few people actually understand or even question it.
+
+Money as a universal medium of exchange is actually a good invention. The problem about our monetary system is that the link:Bank[banks] actually create money out of nothing for granting loans (scriptural money).
+In return the link:Bank[banks] demand real assets as securities. In case the money created out of nothing can not be payed back the link:Bank[bank] keeps the real assets. Additionally, the debtor has to pay interest for the loan. As all our money is created through debt, people can only pay the interest if they or others again take out loans or fellow men get robbed and insolvent. So we are all in a daily battle fighting against each other for money.
+
+== Videos
+To really understand the above paragraph and the problem we recommend to watch the following videos:
+
+* https://www.youtube.com/watch?v=k6zpfE7WjHI[The American dream]
+* https://www.youtube.com/watch?v=jqvKjsIxT_8[Money as debt]
+
+== Books
+To get a critical view on money we recommend these books:
+
+* http://phillysciderm.com/dat/de/Utopia-or-Death-free-books/PDF-1016495965/[Utopia or death]
